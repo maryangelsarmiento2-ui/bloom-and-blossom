@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8eee9">
+<title>Bloom &amp; Blossom | Fresh Flowers</title>
+<style>
+:root{--cream:#fbf7f1;--rose:#a85f68;--green:#657765;--ink:#403b36}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 7%;gap:18px;background:#fbf7f1;position:sticky;top:0;z-index:5}
+.brand{font-size:23px;letter-spacing:.04em;color:var(--rose)}nav a{color:var(--ink);text-decoration:none;margin-left:22px;font:14px Arial,sans-serif}
+.hero{min-height:570px;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:55px 8%;gap:40px;background:#f4e9e2}
+.kicker{font:12px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--green)}
+h1{font-size:clamp(44px,6vw,72px);font-weight:normal;line-height:1.03;margin:18px 0}
+.hero p,.intro{font:16px/1.8 Arial,sans-serif;color:#6d655e;max-width:490px}
+.btn{display:inline-block;background:var(--rose);color:white;padding:15px 25px;text-decoration:none;border-radius:2px;font:13px Arial,sans-serif;letter-spacing:.05em;margin-top:18px}
+.hero img{width:100%;height:450px;object-fit:cover}
+section{padding:78px 8%}.center{text-align:center}.center .intro{margin:12px auto 0}
+h2{font-size:40px;font-weight:normal;margin:12px 0 20px}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;margin-top:40px}
+.product{background:#fff;padding:12px 12px 24px;text-align:center}
+.product img{width:100%;height:300px;object-fit:cover}
+.product h3{font-size:22px;font-weight:normal;margin:18px 0 8px}
+.product p{font:14px/1.6 Arial,sans-serif;color:#746c65;margin:0 10px}
+.note{font:12px Arial,sans-serif;color:var(--green);margin-top:12px}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;background:#f0e5dd}
+.story img{width:100%;height:380px;object-fit:cover}
+.story p{font:15px/1.9 Arial,sans-serif;color:#6d655e}
+.occasion{background:#e7ede4;text-align:center}
+footer{padding:42px 8%;text-align:center;background:#453f39;color:#fbf7f1}
+footer p{font:14px/1.7 Arial,sans-serif;color:#e5dcd5}
+.small{font:12px Arial,sans-serif;color:#8a8078;margin-top:22px}
+@media(max-width:700px){nav{padding:17px 5%;flex-wrap:wrap}.brand{font-size:20px}nav a{margin-left:12px;font-size:12px}.hero{grid-template-columns:1fr;padding:45px 7%;gap:25px}.hero img{height:330px}section{padding:58px 7%}.products{grid-template-columns:1fr}.product img{height:320px}.story{grid-template-columns:1fr}.story img{height:290px}h2{font-size:34px}}
+</style></head>
+<body>
+<nav><div class="brand">Bloom &amp; Blossom</div><div><a href="#flowers">Flowers</a><a href="#about">Our Story</a><a href="#order">Order</a></div></nav>
+<header class="hero">
+<div><div class="kicker">Fresh flowers • Thoughtfully arranged</div><h1>Flowers for<br>life's lovely moments.</h1><p>Thoughtful bouquets, fresh blooms, and little moments of beauty. Find flowers to celebrate, say thank you, or simply brighten someone's day.</p><a class="btn" href="#flowers">EXPLORE THE FLOWERS</a></div>
+<img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1400&q=85" alt="Photograph of a natural fresh flower arrangement">
+</header>
+<section id="flowers" class="center"><div class="kicker">The flower collection</div><h2>A little beauty in every bloom</h2><p class="intro">Choose a favorite style below. Flower varieties and availability may change with the season.</p>
+<div class="products">
+<article class="product"><img src="https://images.unsplash.com/photo-1520763185298-1b434c9193fd?auto=format&fit=crop&w=900&q=85" alt="Photograph of a fresh flower bouquet"><h3>Rose Bouquets</h3><p>Classic roses for romantic gestures, celebrations, and heartfelt surprises.</p><div class="note">Ask us for today's price</div></article>
+<article class="product"><img src="https://images.unsplash.com/photo-1528913775512-624d24b27b96?auto=format&fit=crop&w=900&q=85" alt="Photograph of fresh tulips"><h3>Seasonal Blooms</h3><p>Fresh seasonal flowers selected for their color, character, and beauty.</p><div class="note">Ask us for today's price</div></article>
+<article class="product"><img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=900&q=85" alt="Photograph of a mixed flower arrangement"><h3>Mixed Arrangements</h3><p>A thoughtful mix of fresh flowers, arranged to make an occasion special.</p><div class="note">Ask us for today's price</div></article>
+</div></section>
+<section id="about" class="story">
+<img src="https://images.unsplash.com/photo-1455659817273-f96807779a8a?auto=format&fit=crop&w=1000&q=85" alt="Photograph of flowers in a natural setting">
+<div><div class="kicker">A note from our flower shop</div><h2>Made to make someone smile.</h2><p>At Bloom &amp; Blossom, we believe fresh flowers can turn an ordinary day into a memorable one. We create thoughtful arrangements for life's celebrations, kind gestures, and just-because moments.</p><p>Every order is prepared with care. Contact us to ask about today's fresh flowers, custom bouquets, and delivery availability.</p></div>
+</section>
+<section id="order" class="occasion"><div class="kicker">Let flowers do the talking</div><h2>Ready to send a little joy?</h2><p class="intro">Get in touch to check flower availability, bouquet options, prices, and delivery details.</p><a class="btn" href="mailto:YOUR-EMAIL@example.com?subject=Flower%20order%20enquiry">EMAIL TO ORDER</a><p class="small">Before sharing your site, replace the email link with your real business email and add your location, phone number, and delivery details.</p></section>
+<footer><div class="brand" style="color:#f0cfc8">Bloom &amp; Blossom</div><p>Fresh flowers for life's lovely moments.</p><p>Contact: Add your phone number • Add your location</p><p class="small" style="color:#d4c9c1">© Bloom &amp; Blossom</p></footer>
+</body></html>
